@@ -1,0 +1,166 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\di_lifetime_net_core_mvc\\di_lifetime_net_core_mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|solutionrelative:di_lifetime_net_core_mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\di_lifetime_net_core_mvc\\di_lifetime_net_core_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|solutionrelative:di_lifetime_net_core_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\di_lifetime_net_core_mvc\\di_lifetime_net_core_mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|solutionrelative:di_lifetime_net_core_mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\di_lifetime_net_core_mvc\\di_lifetime_net_core_mvc\\services\\lifetimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|solutionrelative:di_lifetime_net_core_mvc\\services\\lifetimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\di_lifetime_net_core_mvc\\di_lifetime_net_core_mvc\\services\\itransientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|solutionrelative:di_lifetime_net_core_mvc\\services\\itransientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\di_lifetime_net_core_mvc\\di_lifetime_net_core_mvc\\services\\iscopedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|solutionrelative:di_lifetime_net_core_mvc\\services\\iscopedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\di_lifetime_net_core_mvc\\di_lifetime_net_core_mvc\\services\\isingletonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|solutionrelative:di_lifetime_net_core_mvc\\services\\isingletonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\di_lifetime_net_core_mvc\\di_lifetime_net_core_mvc\\di_lifetime_net_core_mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|solutionrelative:di_lifetime_net_core_mvc\\di_lifetime_net_core_mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\di_lifetime_net_core_mvc\\di_lifetime_net_core_mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A747D63-E1B8-9082-F0CD-F4104FF69F57}|DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj|solutionrelative:di_lifetime_net_core_mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "DI_Lifetime_NET_CORE_MVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "DI_Lifetime_NET_CORE_MVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T17:15:53.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "DI_Lifetime_NET_CORE_MVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "DI_Lifetime_NET_CORE_MVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T17:11:49.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LifetimeService.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\Services\\LifetimeService.cs",
+              "RelativeDocumentMoniker": "DI_Lifetime_NET_CORE_MVC\\Services\\LifetimeService.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\Services\\LifetimeService.cs",
+              "RelativeToolTip": "DI_Lifetime_NET_CORE_MVC\\Services\\LifetimeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T17:08:01.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITransientService.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\Services\\ITransientService.cs",
+              "RelativeDocumentMoniker": "DI_Lifetime_NET_CORE_MVC\\Services\\ITransientService.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\Services\\ITransientService.cs",
+              "RelativeToolTip": "DI_Lifetime_NET_CORE_MVC\\Services\\ITransientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T17:06:32.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IScopedService.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\Services\\IScopedService.cs",
+              "RelativeDocumentMoniker": "DI_Lifetime_NET_CORE_MVC\\Services\\IScopedService.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\Services\\IScopedService.cs",
+              "RelativeToolTip": "DI_Lifetime_NET_CORE_MVC\\Services\\IScopedService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T17:06:07.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ISingletonService.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\Services\\ISingletonService.cs",
+              "RelativeDocumentMoniker": "DI_Lifetime_NET_CORE_MVC\\Services\\ISingletonService.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\Services\\ISingletonService.cs",
+              "RelativeToolTip": "DI_Lifetime_NET_CORE_MVC\\Services\\ISingletonService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T17:05:22.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DI_Lifetime_NET_CORE_MVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DI_Lifetime_NET_CORE_MVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T17:09:10.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DI_Lifetime_NET_CORE_MVC.csproj",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj",
+              "RelativeDocumentMoniker": "DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj",
+              "RelativeToolTip": "DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-08T17:07:17.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\Program.cs",
+              "RelativeDocumentMoniker": "DI_Lifetime_NET_CORE_MVC\\Program.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\DI_Lifetime_NET_CORE_MVC\\DI_Lifetime_NET_CORE_MVC\\Program.cs",
+              "RelativeToolTip": "DI_Lifetime_NET_CORE_MVC\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T17:08:41.917Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "DI_Lifetime_NET_CORE_MVC/1.0.0": {
+        "runtime": {
+          "DI_Lifetime_NET_CORE_MVC.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DI_Lifetime_NET_CORE_MVC/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

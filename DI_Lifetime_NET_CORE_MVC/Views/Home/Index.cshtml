@@ -1,0 +1,32 @@
+﻿@* @{
+    ViewData["Title"] = "Home Page";
+}
+@*  *@
+@* <div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div> *@ *@
+
+
+<h2>Dependency Injection Lifetime Example</h2>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Service Type</th>
+        <th>Instance Details</th>
+    </tr>
+    <tr>
+        <td><strong>Singleton</strong></td>
+        <td>@ViewBag.Singleton</td>
+    </tr>
+    <tr>
+        <td><strong>Scoped</strong></td>
+        <td>@ViewBag.Scoped</td>
+    </tr>
+    <tr>
+        <td><strong>Transient</strong></td>
+        <td>@ViewBag.Transient</td>
+    </tr>
+</table>
+
+<p>Refresh the page to observe changes.</p>
